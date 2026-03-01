@@ -1,0 +1,13 @@
+{
+  "name": "bitartist/vvophp-demo",
+  "description": "Demo application for the VVOphp library",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.2",
+    "bitartist/vvophp": "^0.1"
+  },
+  "require-dev": {
+    "tracy/tracy": "^2.11"
+  }
+}
